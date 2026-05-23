@@ -8,6 +8,9 @@
 - Recorta las imágenes 
 - Monta el PDF
 
+5. Subir el PDF a la web de la copisteria
+
+
 
 Notas:
 - Siempre se va a intentar generar los mínimos PDFs posibles.
