@@ -8,6 +8,7 @@
 - Recorta las imágenes 
 - Monta el PDF
 
+
 Notas:
 - Siempre se va a intentar generar los mínimos PDFs posibles.
 - Si varios XMLs pueden autocompletar los huecos de otro, como en el ejemplo al de 4 le faltan 5 cartas, y al de 95 le faltan 4 cartas, esto va a generar un PDF único de 99 cartas para que no te cobren de más.
