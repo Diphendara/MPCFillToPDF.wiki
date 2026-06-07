@@ -20,6 +20,8 @@
 
 2. Sección para subir imagenes desde local
 
+    2.0 Lo de "Recortar bordes extra" es por si quieres recortar los típicos bordes de MPCFill
+
     2.1 Sección donde subir las partes traseras para las cartas de local
 
     2.2 Sección donde subir las partes frontales de las cartas de local
@@ -34,6 +36,7 @@
 
 
 Notas / FAQ:
+
 - Siempre se va a intentar generar los mínimos PDFs posibles.
 - Si varios XMLs pueden autocompletar los huecos de otro, como en el ejemplo al de 4 le faltan 5 cartas, y al de 95 le faltan 4 cartas, esto va a generar un PDF único de 99 cartas para que no te cobren de más.
 - Si un PDF va a pasar de los 500Mb (máximo que permite subir Copisteria Soriano) se detecta y se va a separar en varias partes, esto no afecta en nada, simplemente es más cómodo y generará un .txt especificando cuales se han fusionado
