@@ -10,23 +10,33 @@
 
 5. [Subir el PDF a la web de la copistería](https://github.com/Diphendara/MPCFillToPDF/wiki/Subida-a-la-web-de-la-copister%C3%ADa)
 
-### Opcional
-Si quieres subir imagenes desde tu PC también se puede, ya sea por Proxys personalizados, cartas/artes que no encuentras en MPCFill (suele pasar con los Secret Lairs) y es tan sencillo como:
 
-OP 1- Subir las imágenes
+## Explicación de cada sección
+<img width="1202" height="792" alt="Sin título-1" src="https://github.com/user-attachments/assets/257df72b-8f98-4a49-979d-1de92ac005cb" />
 
-OP 2- Seleccionar que Traseras son para cada carta subida desde local
+1. Sección donde subir los XML de MPCFill, indica la cantidad de cartas
 
-OP 3- Indicar si necesita recorte de bordes como ocurre con las imágenes bajadas de MPCFill directamente
+    1.1 Puedes ver una preview del XML
+
+2. Sección para subir imagenes desde local
+
+    2.1 Sección donde subir las partes traseras para las cartas de local
+
+    2.2 Sección donde subir las partes frontales de las cartas de local
+
+3. Generar PDF para Soriano o sin partes de atras
+
+4. Barra de proceso, con texto indicador a la izquierda 
+
+5. Botón para cambiar donde acaban los PDFs generados 
+
+6. Resumen de los datos y donde indica que huecos hay en cada XML y si al final con todo procesado hay huecos.
 
 
-
-Notas:
+Notas / FAQ:
 - Siempre se va a intentar generar los mínimos PDFs posibles.
 - Si varios XMLs pueden autocompletar los huecos de otro, como en el ejemplo al de 4 le faltan 5 cartas, y al de 95 le faltan 4 cartas, esto va a generar un PDF único de 99 cartas para que no te cobren de más.
 - Si un PDF va a pasar de los 500Mb (máximo que permite subir Copisteria Soriano) se detecta y se va a separar en varias partes, esto no afecta en nada, simplemente es más cómodo y generará un .txt especificando cuales se han fusionado
-
-<img width="1202" height="792" alt="Sin título-1" src="https://github.com/user-attachments/assets/bb537c5a-9e04-4206-a6a6-45db66160d9e" />
-
+- Si se descargan MUCHAS imágenes desde XML puede que te de error porque google puede tener un falso positivo de "bot" (MPCFill usa google drive)
 
 
