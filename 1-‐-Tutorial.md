@@ -12,11 +12,13 @@
 
 
 ## Explicación de cada sección
-<img width="1202" height="792" alt="Sin título-1" src="https://github.com/user-attachments/assets/257df72b-8f98-4a49-979d-1de92ac005cb" />
+<img width="1235" height="866" alt="Sin título-2" src="https://github.com/user-attachments/assets/4f58a718-b534-4a06-96a9-d3848c617fa2" />
 
-1. Sección donde subir los XML de MPCFill, indica la cantidad de cartas
+0. Selector de TCG
 
-    1.1 Puedes ver una preview del XML
+1. Sección donde subir los XML de MPCFill o la URL, indica la cantidad de cartas
+
+    1.1 Puedes ver una preview del XML, seleccionar si imprimir o no el sideboard
 
 2. Sección para subir imagenes desde local
 
@@ -26,13 +28,14 @@
 
     2.2 Sección donde subir las partes frontales de las cartas de local
 
-3. Generar PDF para Soriano o sin partes de atras
+3. Generar PDF para Soriano o sin partes de atrás
 
 4. Barra de proceso, con texto indicador a la izquierda 
 
 5. Botón para cambiar donde acaban los PDFs generados 
 
-6. Resumen de los datos y donde indica que huecos hay en cada XML y si al final con todo procesado hay huecos.
+6. Resumen de los datos y donde indica que huecos quedarán cuando se generen los PDFs
+
 
 
 Notas / FAQ:
