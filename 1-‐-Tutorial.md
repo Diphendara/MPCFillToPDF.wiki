@@ -8,7 +8,7 @@
 - Recorta las imágenes 
 - Monta el PDF
 
-5. [Subir el PDF a la web de la copistería](https://github.com/Diphendara/MPCFillToPDF/wiki/Subida-a-la-web-de-la-copister%C3%ADa)
+5. [Subir el PDF a la web de la copistería](https://github.com/Diphendara/MPCFillToPDF/wiki/2-%E2%80%90-Subida-a-la-web-de-la-copister%C3%ADa)
 
 
 ## Explicación de cada sección
