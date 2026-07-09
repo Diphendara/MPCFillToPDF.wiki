@@ -1,7 +1,9 @@
 # Tutorial
 Si buscas un tutorial mira aquí -> https://github.com/Diphendara/MPCFillToPDF/wiki/1-%E2%80%90-Tutorial
 
-Sweet Spoots
+
+# Precios
+## Sweet Spots
 
 | Cartas | Páginas | Precio | €/carta | Motivo |
 |---------|----------|---------|----------|--------|
@@ -10,7 +12,7 @@ Sweet Spoots
 | 1305 | 290 | 97,16 € | 0,07 € | Primer punto donde bajas a **0,07 €/carta**. |
 | 1800 | 400 | 122,57 € | 0,07 € | Último punto antes del siguiente gran salto de precio (**402 páginas**). |
 
-# Precios
+## Por carta-conjunto
 Precios (09-07-25)
 | Cartas     | Páginas   | €/carta |
 |------------|-----------|----------|
