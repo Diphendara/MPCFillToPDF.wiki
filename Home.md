@@ -15,7 +15,7 @@ Si buscas un tutorial mira aquí -> https://github.com/Diphendara/MPCFillToPDF/w
 | 1800 | 400 | 122,57 € | 0,07 € | Último punto antes del siguiente gran salto de precio (**402 páginas**). |
 
 ## Por carta-conjunto
-Precios (09-07-25)
+Precios (09-07-25), tabla indicativa, para precios con [más detalles ir aquí ](https://docs.google.com/spreadsheets/d/1pWJdd3udm5_zUKJo8GV6gJzhUUSPC7e9nZuBR6Nszbo/edit?usp=sharing)
 | Cartas     | Páginas   | €/carta |
 |------------|-----------|----------|
 | 9          | 2         | 2,86 € |
