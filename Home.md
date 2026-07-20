@@ -7,7 +7,7 @@ Si buscas un tutorial mira aquí -> https://github.com/Diphendara/MPCFillToPDF/w
 [Precios con mucho más detalle](https://docs.google.com/spreadsheets/d/1pWJdd3udm5_zUKJo8GV6gJzhUUSPC7e9nZuBR6Nszbo/edit?usp=sharing) 
 ## Sweet Spots
 
-| Cartas | Páginas | Precio | €/carta | Motivo |
+| Cartas (9 proxys = 2 páginas, frontales + traseras) | Páginas | Precio | €/carta | Motivo |
 |---------|----------|---------|----------|--------|
 | 495 | 110 | 50,52 € | 0,10 € | Primer punto donde bajas a **0,10 €/carta** y además cuesta menos que la opción de 450 cartas. |
 | 900 | 200 | 71,34 € | 0,08 € | Último punto antes del gran salto de precio de **202 páginas**. |
@@ -16,7 +16,7 @@ Si buscas un tutorial mira aquí -> https://github.com/Diphendara/MPCFillToPDF/w
 
 ## Por carta-conjunto
 Precios (09-07-25), tabla indicativa, para precios con [más detalles ir aquí ](https://docs.google.com/spreadsheets/d/1pWJdd3udm5_zUKJo8GV6gJzhUUSPC7e9nZuBR6Nszbo/edit?usp=sharing)
-| Cartas     | Páginas   | €/carta |
+| Cartas (9 proxys = 2 páginas, frontales + traseras)    | Páginas   | €/carta |
 |------------|-----------|----------|
 | 9          | 2         | 2,86 € |
 | 18         | 4         | 1,47 € |
