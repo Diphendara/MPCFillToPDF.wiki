@@ -14,8 +14,6 @@
 ## Explicación de cada sección
 <img width="1307" height="765" alt="1" src="https://github.com/user-attachments/assets/2eb20e0e-a6f2-41ac-af71-cfcf82800a78" />
 
-0. Selector de TCG
-
 1. Para subir XML de MPCFill
 
 2. Para añadir Decks desde URL, una vez lo abres te sale que webs están aceptadas
