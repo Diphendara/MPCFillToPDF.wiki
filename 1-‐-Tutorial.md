@@ -12,34 +12,28 @@
 
 
 ## Explicación de cada sección
-<img width="1235" height="866" alt="Sin título-2" src="https://github.com/user-attachments/assets/4f58a718-b534-4a06-96a9-d3848c617fa2" />
+<img width="1307" height="765" alt="1" src="https://github.com/user-attachments/assets/2eb20e0e-a6f2-41ac-af71-cfcf82800a78" />
 
+![alt](url)
 0. Selector de TCG
 
-1. Sección donde subir los XML de MPCFill o la URL, indica la cantidad de cartas
+1. Para subir XML de MPCFill
 
-    1.1 Puedes ver una preview del XML, seleccionar si imprimir o no el sideboard
+2. Para añadir Decks desde URL, una vez lo abres te sale que webs están aceptadas
 
-2. Sección para subir imagenes desde local
+3. Añadir deck desde una lista, habrá que seleccionar que TCG se sube
 
-    2.0 Lo de "Recortar bordes extra" es por si quieres recortar los típicos bordes de MPCFill
+4. Resumen de los decks subidos, ahí podrás gestionar cantidad, sideboard, ver las listas etc
 
-    2.1 Sección donde subir las partes traseras para las cartas de local
+5. Botón para generar los PDFs
 
-    2.2 Sección donde subir las partes frontales de las cartas de local
+6. Sección donde subir las imagenes locales para rellenar huecos o proxys personalizados por ejemplo.
 
-3. Generar PDF para Soriano o sin partes de atrás
-
-4. Barra de proceso, con texto indicador a la izquierda 
-
-5. Botón para cambiar donde acaban los PDFs generados 
-
-6. Resumen de los datos y donde indica que huecos quedarán cuando se generen los PDFs
-
+7. Resumen de todo lo subido
 
 
 Notas / FAQ:
-
+- La pestaña de configuracion puede: Cambiar donde acabarán los PDFs, el tamaño maximo de los PDFs y las lineas de corte.
 - Siempre se va a intentar generar los mínimos PDFs posibles.
 - Si varios XMLs pueden autocompletar los huecos de otro, como en el ejemplo al de 4 le faltan 5 cartas, y al de 95 le faltan 4 cartas, esto va a generar un PDF único de 99 cartas para que no te cobren de más.
 - Si un PDF va a pasar de los 500Mb (máximo que permite subir Copisteria Soriano) se detecta y se va a separar en varias partes, esto no afecta en nada, simplemente es más cómodo y generará un .txt especificando cuales se han fusionado
